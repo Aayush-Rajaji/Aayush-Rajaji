@@ -12,7 +12,7 @@
 
 [![Profile Views](https://komarev.com/ghpvc/?username=Aayush-Rajaji&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/Aayush-Rajaji)
 
-[![LinkedIn](https://img.shields.io/twitter/follow/aayushrajaji?logo=linkedin&style=for-the-badge)](https://www.linkedin.com/in/aayushrajaji/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aayushrajaji/)
 
 ### 🚀 About Me
 
