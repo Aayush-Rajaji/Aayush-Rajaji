@@ -20,6 +20,7 @@
 - 🔭 Also building **Nexurmedia** and local-first AI agent tooling ([hyper-cortex](https://github.com/Aayush-Rajaji/hyper-cortex))
 - 🌱 Currently exploring **AI agents, Obsidian plugins & automation workflows**
 - 💬 Ask me about **JavaScript, Python, SEO Engineering, GEO/AEO & AI Visibility**
+- 🌐 Portfolio: [aayushrajaji-portfolio-website.vercel.app](https://aayushrajaji-portfolio-website.vercel.app/)
 - 📫 Reach me via [LinkedIn](https://www.linkedin.com/in/aayushrajaji/) or [wescaleo.in](https://www.wescaleo.in)
 - ⚡ Fun fact: **If it can be built, I'm building it 🛠️**
 
@@ -36,6 +37,9 @@
 </a>
 <a href="https://github.com/Aayush-Rajaji">
   <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
+</a>
+<a href="https://aayushrajaji-portfolio-website.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website" />
 </a>
 
 ## 🛠️ Tech Stack
@@ -74,6 +78,9 @@
 ---
 
 ## 📌 Featured Work
+
+- [**Portfolio Website**](https://aayushrajaji-portfolio-website.vercel.app/) — Personal portfolio of shipped work, case studies & writing (Next.js / static, deployed on Vercel)
+- [**NexurMedia Studio**](https://nexurmedia.in/) — 16 browser-native motion engines; select a preset and export studio MP4s from the browser
 
 - [**venture-stack-india**](https://github.com/Aayush-Rajaji/venture-stack-india) — Institutional operating stack & government capital directory for Indian founders
 - [**seo-engineering-playbook**](https://github.com/Aayush-Rajaji/seo-engineering-playbook) — Master SEO Engineering playbook across Technical SEO & AI Search (GEO/AEO)
